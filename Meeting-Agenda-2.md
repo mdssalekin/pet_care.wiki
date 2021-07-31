@@ -1,6 +1,6 @@
 
 # Meeting Agenda
-#### Date/Location: 13-Aug-2021, Google Meet 
+#### Date/Location: 04-Aug-2021, Google Meet 
 
  Information Updates/Reminders 
 ============================= 
