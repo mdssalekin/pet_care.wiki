@@ -5,7 +5,7 @@
 
 Decisions
 =========
-* Node.js Programming Language is selected for the project.
+* Node.js is selected for the project.
 * React.js is selected as a FrameWork.
 
 Actions
