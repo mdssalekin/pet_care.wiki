@@ -107,7 +107,7 @@ Operating environment for "Pet Care" is as listed below:
 
 ### 3.1 Functional Requirements
 1. **As a user** <br/>
-**I want to** a foster home for my pet<br/>
+**I want to** book a foster home for my pet<br/>
 **so that,** when i am abroad or in tour, i will not have concern for my pet until i return.
 #### Confirmation
 * User will have to put his/her name, age, NID number/Passport number/Birth Certificate number, contact number, email id and house address to register.
