@@ -1,1 +1,1 @@
-![CSE327 Alter](https://user-images.githubusercontent.com/51873832/128613195-1152e6a8-b75a-4c8a-ba2b-c164b28ffa9f.png)
+![CSE327 Alter](https://user-images.githubusercontent.com/51873832/128641150-701ae0c8-5325-453e-a98e-9187100f67db.png)
